@@ -1,0 +1,9 @@
+[build-options]
+  observabilityIncluded = true
+
+[package]
+  distribution = "2201.9.2"
+  name = "greetings_service_bitbucket"
+  org = "choreouptime"
+  version = "0.1.0"
+
